@@ -1,0 +1,11 @@
+C:\Users\PC\source\repos\SenSoutenance\AppSenSoutenance\bin\Debug\AppSenSoutenance.exe.config
+C:\Users\PC\source\repos\SenSoutenance\AppSenSoutenance\bin\Debug\AppSenSoutenance.exe
+C:\Users\PC\source\repos\SenSoutenance\AppSenSoutenance\bin\Debug\AppSenSoutenance.pdb
+C:\Users\PC\source\repos\SenSoutenance\AppSenSoutenance\obj\Debug\AppSenSoutenance.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\SenSoutenance\AppSenSoutenance\obj\Debug\AppSenSoutenance.FrmConnexion.resources
+C:\Users\PC\source\repos\SenSoutenance\AppSenSoutenance\obj\Debug\AppSenSoutenance.FrmMDI.resources
+C:\Users\PC\source\repos\SenSoutenance\AppSenSoutenance\obj\Debug\AppSenSoutenance.Properties.Resources.resources
+C:\Users\PC\source\repos\SenSoutenance\AppSenSoutenance\obj\Debug\AppSenSoutenance.csproj.GenerateResource.cache
+C:\Users\PC\source\repos\SenSoutenance\AppSenSoutenance\obj\Debug\AppSenSoutenance.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\SenSoutenance\AppSenSoutenance\obj\Debug\AppSenSoutenance.exe
+C:\Users\PC\source\repos\SenSoutenance\AppSenSoutenance\obj\Debug\AppSenSoutenance.pdb
